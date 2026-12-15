@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.18.1"
+  version: "0.18.2"
   python_min: "3.12"
 
 recipe:
@@ -19,7 +19,7 @@ outputs:
       version: ${{ version }}
     source:
       url: https://pypi.org/packages/source/h/hydra-kernel/hydra_kernel-${{ version }}.tar.gz
-      sha256: "a7b5febd27fc653db48d5e43fcf9c58c7cceeb5e76c18035a684110c04e75265"
+      sha256: "c40be7d63da45e1ba08879e45cde330250029bb3482aa39baf345b19d240c297"
     build:
       noarch: python
       script:
@@ -48,7 +48,7 @@ outputs:
       version: ${{ version }}
     source:
       url: https://pypi.org/packages/source/h/hydra-rdf/hydra_rdf-${{ version }}.tar.gz
-      sha256: "310fae98b8e14be58956bf3aec366e8d564b7807360053f13d1cdf1b703257c9"
+      sha256: "cb696fa5e81445855ec23b71510d5df76e9fbc8c77b3ad99a7d195237435e07c"
     build:
       noarch: python
       script:
@@ -77,7 +77,7 @@ outputs:
       version: ${{ version }}
     source:
       url: https://pypi.org/packages/source/h/hydra-pg/hydra_pg-${{ version }}.tar.gz
-      sha256: "09ac2761c93cb820b1e257b6d30bce96261e66d3012ac771f8196e645aa4f497"
+      sha256: "1cab8bde40bba4319d7e87eaf5fd6492bc53cb68d8015ebead26f18db42f452d"
     build:
       noarch: python
       script:
@@ -138,7 +138,7 @@ outputs:
       version: ${{ version }}
     source:
       url: https://pypi.org/packages/source/h/hydra-python/hydra_python-${{ version }}.tar.gz
-      sha256: "55e081c79218d439ec5213e2faf66ef97a5629549bb16c30e9d35b1e4f12f7a5"
+      sha256: "c232068684568430c9d0c6171c669f9cad54e6777c4c43da12e13b3769c705a1"
     build:
       noarch: python
       script:
